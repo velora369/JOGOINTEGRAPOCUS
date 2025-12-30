@@ -1,0 +1,222 @@
+[
+  {
+    "id": "case_001",
+    "phase": 1,
+    "title": "Falta de Ar Súbita",
+    "description": "Paciente masculino, 65 anos, hipertenso. Chega ao PS com dispneia súbita há 1 hora. PA 160/90, FC 110, SatO2 88%. Ausculta com crepitações difusas.",
+    "correct_action": "pocus_pulmonar",
+    "options": [
+      { "id": "pocus_pulmonar", "label": "Realizar POCUS Pulmonar" },
+      { "id": "pocus_cardiaco", "label": "Realizar POCUS Cardíaco" },
+      { "id": "rx_torax", "label": "Solicitar RX de Tórax (demora 1h)" }
+    ],
+    "findings": {
+      "pocus_pulmonar": "Linhas B difusas bilaterais em todos os campos pulmonares.",
+      "pocus_cardiaco": "Função VE preservada, sem derrame.",
+      "rx_torax": "Indisponível no momento."
+    },
+    "diagnosis": "Edema Agudo de Pulmão (Congestão)",
+    "conduct": "Iniciar diurético e vasodilatador (se PA permitir).",
+    "explanation": "Quadro clássico de EAP. POCUS pulmonar com Linhas B confirma congestão."
+  },
+  {
+    "id": "case_002",
+    "phase": 1,
+    "title": "Dor Torácica e Hipotensão",
+    "description": "Mulher, 30 anos, vítima de colisão auto x auto. Dor torácica e dispneia. PA 80/50, FC 120. Turgência jugular presente.",
+    "correct_action": "efast",
+    "options": [
+      { "id": "efast", "label": "Realizar eFAST / Janela Pericárdica" },
+      { "id": "pocus_pulmonar", "label": "Realizar POCUS Pulmonar" },
+      { "id": "analgesia", "label": "Analgesia e observação" }
+    ],
+    "findings": {
+      "efast": "Lâmina anecóica separando folhas do pericárdio (Derrame Pericárdico) com colapso de VD.",
+      "pocus_pulmonar": "Deslizamento presente, sem linhas B.",
+      "analgesia": "Paciente piora a hipotensão."
+    },
+    "diagnosis": "Tamponamento Cardíaco",
+    "conduct": "Pericardiocentese de alívio / Toracotomia.",
+    "explanation": "Tríade de Beck (hipotensão, hipofonese - difícil ouvir no trauma, turgência). Trauma + Choque obstrutivo provável."
+  },
+  {
+    "id": "case_003",
+    "phase": 2,
+    "title": "Falta de Ar em DPOC",
+    "description": "Homem, 70 anos, tabagista (DPOC). Piora da dispneia há 3 dias. Tosse produtiva. PA 130/80, SatO2 90%.",
+    "correct_action": "pocus_pulmonar",
+    "options": [
+      { "id": "pocus_pulmonar", "label": "Realizar POCUS Pulmonar" },
+      { "id": "pocus_cardiaco", "label": "Realizar POCUS Cardíaco" }
+    ],
+    "findings": {
+      "pocus_pulmonar": "Linhas A predominantes (pulmão seco). Consolidação subpleural em base D.",
+      "pocus_cardiaco": "Sem alterações agudas."
+    },
+    "diagnosis": "Descompensação infecciosa (Pneumonia) / Broncoespasmo",
+    "conduct": "Antibiótico + Broncodilatador.",
+    "explanation": "Perfil A (seco) afasta congestão. Consolidação sugere pneumonia."
+  },
+  {
+    "id": "case_004",
+    "phase": 2,
+    "title": "Dispneia e Dor Pleurítica",
+    "description": "Jovem, 25 anos, dor súbita em hemitórax D e dispneia leve. Sem comorbidades.",
+    "correct_action": "pocus_pulmonar",
+    "options": [
+      { "id": "pocus_pulmonar", "label": "Realizar POCUS Pulmonar" },
+      { "id": "ecg", "label": "ECG" }
+    ],
+    "findings": {
+      "pocus_pulmonar": "Ausência de deslizamento pleural (lung sliding) em ápice D. Ponto pulmonar (lung point) visível.",
+      "ecg": "Taquicardia sinusal."
+    },
+    "diagnosis": "Pneumotórax",
+    "conduct": "Drenagem torácica ou observação (dependendo do tamanho/instabilidade).",
+    "explanation": "Ausência de sliding + Lung point é patognomônico de pneumotórax."
+  },
+  {
+    "id": "case_005",
+    "phase": 2,
+    "title": "Febre e Tosse",
+    "description": "Mulher, 40 anos, febre há 4 dias e tosse. Ausculta diminuída em base E.",
+    "correct_action": "pocus_pulmonar",
+    "options": [
+      { "id": "pocus_pulmonar", "label": "Realizar POCUS Pulmonar (foco base E)" },
+      { "id": "rx_torax", "label": "RX Tórax" }
+    ],
+    "findings": {
+      "pocus_pulmonar": "Hepatização (sinal do tecido) e broncograma aéreo dinâmico em base E.",
+      "rx_torax": "Opacidade em base E."
+    },
+    "diagnosis": "Pneumonia Lobar",
+    "conduct": "Antibioticoterapia.",
+    "explanation": "Hepatização com broncograma confirma consolidação alveolar."
+  },
+  {
+    "id": "case_006",
+    "phase": 2,
+    "title": "Trauma Torácico",
+    "description": "Paciente bateu o tórax no volante. Dor local. Sat 94%.",
+    "correct_action": "pocus_pulmonar",
+    "options": [
+      { "id": "pocus_pulmonar", "label": "Rastreio de Pneumotórax/Hemotórax" },
+      { "id": "analgesia", "label": "Apenas analgesia" }
+    ],
+    "findings": {
+      "pocus_pulmonar": "Deslizamento preservado. Pequena coleção anecóica em recesso costofrênico (Derrame pleural pequeno).",
+      "analgesia": "Dor melhora."
+    },
+    "diagnosis": "Hemotórax pequeno traumático / Contusão",
+    "conduct": "Observação e controle de dor.",
+    "explanation": "Coleção anecóica sugere líquido (sangue no contexto de trauma)."
+  },
+  {
+    "id": "case_007",
+    "phase": 3,
+    "title": "Choque Indiferenciado",
+    "description": "Idoso chega rebaixado, PA 70/40, pele fria. Sem história clara.",
+    "correct_action": "pocus_cardiaco",
+    "options": [
+      { "id": "pocus_cardiaco", "label": "POCUS Cardíaco (RUSH protocol)" },
+      { "id": "volume", "label": "Dar 2L de Ringer Lactato" }
+    ],
+    "findings": {
+      "pocus_cardiaco": "Ventrículo Esquerdo hiperdinâmico (beijando paredes). VCI colabada.",
+      "volume": "Melhora transitória."
+    },
+    "diagnosis": "Choque Hipovolêmico / Distributivo",
+    "conduct": "Expansão volêmica vigorosa.",
+    "explanation": "Coração hiperdinâmico e VCI fina sugerem falta de volume (pré-carga baixa)."
+  },
+  {
+    "id": "case_008",
+    "phase": 3,
+    "title": "Choque Frio",
+    "description": "Paciente com história de Insuficiência Cardíaca, abandonou remédios. Dispneia e hipotensão.",
+    "correct_action": "pocus_cardiaco",
+    "options": [
+      { "id": "pocus_cardiaco", "label": "POCUS Cardíaco" },
+      { "id": "volume", "label": "Expansão volêmica" }
+    ],
+    "findings": {
+      "pocus_cardiaco": "Ventrículo Esquerdo dilatado, contração muito fraca (Fração de Ejeção baixa). VCI dilatada e fixa.",
+      "volume": "Piora da dispneia (crepitações aumentam)."
+    },
+    "diagnosis": "Choque Cardiogênico",
+    "conduct": "Inotrópicos (Dobutamina) e vasopressores. Evitar volume.",
+    "explanation": "Falha de bomba (FE reduzida) e VCI pletórica contraindicam volume."
+  },
+  {
+    "id": "case_009",
+    "phase": 3,
+    "title": "Parada Cardiorrespiratória (PCR)",
+    "description": "Paciente em AESP (Atividade Elétrica Sem Pulso).",
+    "correct_action": "pocus_cardiaco",
+    "options": [
+      { "id": "pocus_cardiaco", "label": "POCUS Cardíaco (janela subxifoide durante a checagem de pulso)" },
+      { "id": "compressao", "label": "Não fazer nada, só comprimir" }
+    ],
+    "findings": {
+      "pocus_cardiaco": "Standstill (ausência completa de atividade mecânica).",
+      "compressao": "RCP continua."
+    },
+    "diagnosis": "AESP verdadeira / Prognóstico reservado",
+    "conduct": "Buscar causas reversíveis (5Hs e 5Ts), considerar cessar esforços se refratário.",
+    "explanation": "Standstill cardíaco tem pior prognóstico que pseudo-AESP (onde há contração fraca)."
+  },
+  {
+    "id": "case_010",
+    "phase": 3,
+    "title": "Síncope em Jovem",
+    "description": "Atleta, 20 anos, desmaiou no treino. Sopro sistólico ejetivo.",
+    "correct_action": "pocus_cardiaco",
+    "options": [
+      { "id": "pocus_cardiaco", "label": "POCUS Cardíaco" },
+      { "id": "ecg", "label": "ECG" }
+    ],
+    "findings": {
+      "pocus_cardiaco": "Septo interventricular muito espessado (hipertrofia assimétrica).",
+      "ecg": "Sobrecarga de VE."
+    },
+    "diagnosis": "Cardiomiopatia Hipertrófica",
+    "conduct": "Evitar esforço, betabloqueador, avaliação cardiológica.",
+    "explanation": "Hipertrofia septal importante sugere CMH, causa de morte súbita em atletas."
+  },
+  {
+    "id": "case_011",
+    "phase": 1,
+    "title": "Perna Inchada e Dispneia",
+    "description": "Mulher, 50 anos, pós-op de ortopedia. Edema assimétrico em MID e dispneia súbita.",
+    "correct_action": "pocus_tvp",
+    "options": [
+      { "id": "pocus_tvp", "label": "POCUS Vascular (Compressão venosa)" },
+      { "id": "pocus_cardiaco", "label": "POCUS Cardíaco" }
+    ],
+    "findings": {
+      "pocus_tvp": "Veia Poplítea não compressível à manobra.",
+      "pocus_cardiaco": "VD dilatado (Sinal de McConnell)."
+    },
+    "diagnosis": "Tromboembolismo Pulmonar (TEP)",
+    "conduct": "Anticoagulação plena.",
+    "explanation": "TVP confirmada (não compressão) + Clínica de dispneia = TEP."
+  },
+  {
+    "id": "case_012",
+    "phase": 1,
+    "title": "Trauma Abdominal",
+    "description": "Motociclista, colisão frontal. Dor abdominal difusa e hipotensão.",
+    "correct_action": "efast",
+    "options": [
+      { "id": "efast", "label": "FAST / eFAST Completo" },
+      { "id": "tc_abdome", "label": "Tomografia de Abdome" }
+    ],
+    "findings": {
+      "efast": "Líquido livre (anecóico) em Espaço de Morrison (hepatorrenal).",
+      "tc_abdome": "Paciente instável para transporte."
+    },
+    "diagnosis": "Hemoperitônio / Choque Hemorrágico",
+    "conduct": "Laparotomia exploradora (Cirurgia).",
+    "explanation": "FAST positivo em paciente instável = Bloco Cirúrgico. Não levar para TC."
+  }
+]
